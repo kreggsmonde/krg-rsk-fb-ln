@@ -329,6 +329,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep33_20261128_094301.mp4",
     "thumbnail_file": "thumb_ep33_20261128_094301.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 34,
+    "topic": "Искусство нежного отказа: как говорить «нет» и оставаться близкими",
+    "date": "2026-11-29T10:06:45.530100",
+    "duration_sec": 1347.2,
+    "duration_min": 22.45,
+    "video_file": "podcast_ep34_20261129_094537.mp4",
+    "thumbnail_file": "thumb_ep34_20261129_094537.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
