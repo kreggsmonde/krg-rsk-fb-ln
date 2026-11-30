@@ -339,6 +339,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep34_20261129_094537.mp4",
     "thumbnail_file": "thumb_ep34_20261129_094537.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 35,
+    "topic": "Искусство возвращать контакт: как прекратить отдаление и снова “мы”",
+    "date": "2026-11-30T11:17:23.836270",
+    "duration_sec": 1354.47,
+    "duration_min": 22.57,
+    "video_file": "podcast_ep35_20261130_105649.mp4",
+    "thumbnail_file": "thumb_ep35_20261130_105649.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
