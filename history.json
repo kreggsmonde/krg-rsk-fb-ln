@@ -348,5 +348,15 @@
     "video_file": "podcast_ep35_20261130_105649.mp4",
     "thumbnail_file": "thumb_ep35_20261130_105649.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 36,
+    "topic": "Искусство просить и не торговаться: как перестать «выкупать» любовь",
+    "date": "2026-12-01T18:51:49.607883",
+    "duration_sec": 1356.92,
+    "duration_min": 22.62,
+    "video_file": "podcast_ep36_20261201_183016.mp4",
+    "thumbnail_file": "thumb_ep36_20261201_183016.jpg",
+    "platform": "Local"
   }
 ]
