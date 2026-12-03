@@ -359,6 +359,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep36_20261201_183016.mp4",
     "thumbnail_file": "thumb_ep36_20261201_183016.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 37,
+    "topic": "Искусство “мягкого” возвращения: как снова сближаться после неловкости и стыда",
+    "date": "2026-12-03T00:02:41.921008",
+    "duration_sec": 1361.17,
+    "duration_min": 22.69,
+    "video_file": "podcast_ep37_20261202_234422.mp4",
+    "thumbnail_file": "thumb_ep37_20261202_234422.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
