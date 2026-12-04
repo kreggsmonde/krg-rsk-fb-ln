@@ -369,6 +369,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep37_20261202_234422.mp4",
     "thumbnail_file": "thumb_ep37_20261202_234422.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 38,
+    "topic": "Искусство просить о заботе без роли «нищего внимания»: как формировать взаимность",
+    "date": "2026-12-04T03:09:58.132104",
+    "duration_sec": 1361.72,
+    "duration_min": 22.7,
+    "video_file": "podcast_ep38_20261204_024735.mp4",
+    "thumbnail_file": "thumb_ep38_20261204_024735.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
