@@ -379,6 +379,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep38_20261204_024735.mp4",
     "thumbnail_file": "thumb_ep38_20261204_024735.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 39,
+    "topic": "Искусство спокойной честности: говорить правду без холодной строгости",
+    "date": "2026-12-05T10:21:20.907602",
+    "duration_sec": 1445.56,
+    "duration_min": 24.09,
+    "video_file": "podcast_ep39_20261205_100416.mp4",
+    "thumbnail_file": "thumb_ep39_20261205_100416.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
