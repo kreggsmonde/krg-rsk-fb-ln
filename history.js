@@ -389,6 +389,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep39_20261205_100416.mp4",
     "thumbnail_file": "thumb_ep39_20261205_100416.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 40,
+    "topic": "Искусство нежной ясности: как говорить о потребностях, не превращая разговор в требование",
+    "date": "2026-12-06T10:10:37.257045",
+    "duration_sec": 1365.59,
+    "duration_min": 22.76,
+    "video_file": "podcast_ep40_20261206_094754.mp4",
+    "thumbnail_file": "thumb_ep40_20261206_094754.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
