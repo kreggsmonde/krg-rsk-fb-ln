@@ -398,5 +398,15 @@
     "video_file": "podcast_ep40_20261206_094754.mp4",
     "thumbnail_file": "thumb_ep40_20261206_094754.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 41,
+    "topic": "Искусство эмоциональной безопасности: как не накалять тишину и возвращать «мы»",
+    "date": "2026-12-07T11:12:04.345436",
+    "duration_sec": 1375.45,
+    "duration_min": 22.92,
+    "video_file": "podcast_ep41_20261207_105419.mp4",
+    "thumbnail_file": "thumb_ep41_20261207_105419.jpg",
+    "platform": "Local"
   }
 ]
