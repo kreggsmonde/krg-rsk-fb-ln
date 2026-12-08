@@ -409,6 +409,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep41_20261207_105419.mp4",
     "thumbnail_file": "thumb_ep41_20261207_105419.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 42,
+    "topic": "Искусство просить тепло через действия: как быть услышанной без лишних разговоров",
+    "date": "2026-12-08T13:02:53.925041",
+    "duration_sec": 1391.12,
+    "duration_min": 23.19,
+    "video_file": "podcast_ep42_20261208_124449.mp4",
+    "thumbnail_file": "thumb_ep42_20261208_124449.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
