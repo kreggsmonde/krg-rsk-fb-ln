@@ -428,5 +428,15 @@
     "video_file": "podcast_ep43_20261209_140749.mp4",
     "thumbnail_file": "thumb_ep43_20261209_140749.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 44,
+    "topic": "Искусство обсуждать потребности, когда «привычно молчать»: как говорить, не превращая близость в допрос",
+    "date": "2026-12-10T16:44:42.755419",
+    "duration_sec": 1388.24,
+    "duration_min": 23.14,
+    "video_file": "podcast_ep44_20261210_161744.mp4",
+    "thumbnail_file": "thumb_ep44_20261210_161744.jpg",
+    "platform": "Local"
   }
 ]
