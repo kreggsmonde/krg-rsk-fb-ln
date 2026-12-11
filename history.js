@@ -439,6 +439,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep44_20261210_161744.mp4",
     "thumbnail_file": "thumb_ep44_20261210_161744.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 45,
+    "topic": "Искусство нежного примирения после конфликта: как возвращать «мы» без проигравших",
+    "date": "2026-12-11T17:55:30.180957",
+    "duration_sec": 1310.03,
+    "duration_min": 21.83,
+    "video_file": "podcast_ep45_20261211_173206.mp4",
+    "thumbnail_file": "thumb_ep45_20261211_173206.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
