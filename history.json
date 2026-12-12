@@ -448,5 +448,15 @@
     "video_file": "podcast_ep45_20261211_173206.mp4",
     "thumbnail_file": "thumb_ep45_20261211_173206.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 46,
+    "topic": "Искусство бережного “мы”: как договариваться без скрытых ожиданий",
+    "date": "2026-12-12T16:44:07.915059",
+    "duration_sec": 1343.39,
+    "duration_min": 22.39,
+    "video_file": "podcast_ep46_20261212_162343.mp4",
+    "thumbnail_file": "thumb_ep46_20261212_162343.jpg",
+    "platform": "Local"
   }
 ]
