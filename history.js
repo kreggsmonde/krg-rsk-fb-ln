@@ -459,6 +459,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep46_20261212_162343.mp4",
     "thumbnail_file": "thumb_ep46_20261212_162343.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 47,
+    "topic": "Искусство просить «объясни» без допроса: как вернуть ясность и нежность",
+    "date": "2026-12-13T15:45:26.457863",
+    "duration_sec": 1344.99,
+    "duration_min": 22.42,
+    "video_file": "podcast_ep47_20261213_152501.mp4",
+    "thumbnail_file": "thumb_ep47_20261213_152501.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
