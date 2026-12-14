@@ -469,6 +469,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep47_20261213_152501.mp4",
     "thumbnail_file": "thumb_ep47_20261213_152501.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 48,
+    "topic": "Искусство тёплого «давай вместе»: как обсуждать решения, не превращая их в бой",
+    "date": "2026-12-14T17:09:35.899671",
+    "duration_sec": 1344.99,
+    "duration_min": 22.42,
+    "video_file": "podcast_ep48_20261214_164541.mp4",
+    "thumbnail_file": "thumb_ep48_20261214_164541.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
