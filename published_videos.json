@@ -478,5 +478,15 @@
     "video_file": "podcast_ep48_20261214_164541.mp4",
     "thumbnail_file": "thumb_ep48_20261214_164541.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 49,
+    "topic": "Искусство возвращать нежность после обиды: как говорить «мне больно» и не рушить «мы»",
+    "date": "2026-12-15T21:45:07.915893",
+    "duration_sec": 1386.01,
+    "duration_min": 23.1,
+    "video_file": "podcast_ep49_20261215_212428.mp4",
+    "thumbnail_file": "thumb_ep49_20261215_212428.jpg",
+    "platform": "Local"
   }
 ]
