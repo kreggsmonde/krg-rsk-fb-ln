@@ -488,5 +488,15 @@
     "video_file": "podcast_ep49_20261215_212428.mp4",
     "thumbnail_file": "thumb_ep49_20261215_212428.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 50,
+    "topic": "Искусство просить “просто побыть рядом”: как выдерживать близость без тревожной проверки",
+    "date": "2026-12-16T13:20:38.498312",
+    "duration_sec": 1348.57,
+    "duration_min": 22.48,
+    "video_file": "podcast_ep50_20261216_130621.mp4",
+    "thumbnail_file": "thumb_ep50_20261216_130621.jpg",
+    "platform": "Local"
   }
 ]
