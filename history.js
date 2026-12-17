@@ -499,6 +499,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep50_20261216_130621.mp4",
     "thumbnail_file": "thumb_ep50_20261216_130621.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 51,
+    "topic": "Искусство просить “время на себя” так, чтобы отношения становились устойчивее, а не холоднее",
+    "date": "2026-12-17T08:16:44.077717",
+    "duration_sec": 1396.19,
+    "duration_min": 23.27,
+    "video_file": "podcast_ep51_20261217_075909.mp4",
+    "thumbnail_file": "thumb_ep51_20261217_075909.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
