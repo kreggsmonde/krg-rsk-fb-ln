@@ -508,5 +508,15 @@
     "video_file": "podcast_ep51_20261217_075909.mp4",
     "thumbnail_file": "thumb_ep51_20261217_075909.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 52,
+    "topic": "Искусство говорить «мне важно» вместо «ты должен»: как просить о своём и сохранять любовь",
+    "date": "2026-12-18T07:54:11.285832",
+    "duration_sec": 1375.4,
+    "duration_min": 22.92,
+    "video_file": "podcast_ep52_20261218_074101.mp4",
+    "thumbnail_file": "thumb_ep52_20261218_074101.jpg",
+    "platform": "Local"
   }
 ]
