@@ -518,5 +518,15 @@
     "video_file": "podcast_ep52_20261218_074101.mp4",
     "thumbnail_file": "thumb_ep52_20261218_074101.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 53,
+    "topic": "Искусство “мне так страшно”: как говорить о тревоге и не разрушать близость",
+    "date": "2026-12-19T07:39:26.715600",
+    "duration_sec": 1365.85,
+    "duration_min": 22.76,
+    "video_file": "podcast_ep53_20261219_072209.mp4",
+    "thumbnail_file": "thumb_ep53_20261219_072209.jpg",
+    "platform": "Local"
   }
 ]
