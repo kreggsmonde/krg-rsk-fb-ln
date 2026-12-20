@@ -528,5 +528,15 @@
     "video_file": "podcast_ep53_20261219_072209.mp4",
     "thumbnail_file": "thumb_ep53_20261219_072209.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 54,
+    "topic": "Искусство исцелять паузу: как пережить отдаление и не потерять любовь",
+    "date": "2026-12-20T07:48:32.493005",
+    "duration_sec": 1392.78,
+    "duration_min": 23.21,
+    "video_file": "podcast_ep54_20261220_073111.mp4",
+    "thumbnail_file": "thumb_ep54_20261220_073111.jpg",
+    "platform": "Local"
   }
 ]
