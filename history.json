@@ -538,5 +538,15 @@
     "video_file": "podcast_ep54_20261220_073111.mp4",
     "thumbnail_file": "thumb_ep54_20261220_073111.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 55,
+    "topic": "Искусство «мягкого ремонта»: как чинить близость после обид и неловкости",
+    "date": "2026-12-21T08:38:23.116859",
+    "duration_sec": 1364.94,
+    "duration_min": 22.75,
+    "video_file": "podcast_ep55_20261221_081925.mp4",
+    "thumbnail_file": "thumb_ep55_20261221_081925.jpg",
+    "platform": "Local"
   }
 ]
