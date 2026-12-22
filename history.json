@@ -548,5 +548,15 @@
     "video_file": "podcast_ep55_20261221_081925.mp4",
     "thumbnail_file": "thumb_ep55_20261221_081925.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 56,
+    "topic": "Искусство возвращать доверие после фразы «я больше не верю»",
+    "date": "2026-12-22T08:45:34.897162",
+    "duration_sec": 1370.32,
+    "duration_min": 22.84,
+    "video_file": "podcast_ep56_20261222_082302.mp4",
+    "thumbnail_file": "thumb_ep56_20261222_082302.jpg",
+    "platform": "Local"
   }
 ]
