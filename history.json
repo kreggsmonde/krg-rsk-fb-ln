@@ -558,5 +558,15 @@
     "video_file": "podcast_ep56_20261222_082302.mp4",
     "thumbnail_file": "thumb_ep56_20261222_082302.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 57,
+    "topic": "Искусство просить бережно: как называть чувства и не включать обиду",
+    "date": "2026-12-23T08:31:23.447685",
+    "duration_sec": 1398.61,
+    "duration_min": 23.31,
+    "video_file": "podcast_ep57_20261223_081355.mp4",
+    "thumbnail_file": "thumb_ep57_20261223_081355.jpg",
+    "platform": "Local"
   }
 ]
