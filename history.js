@@ -569,6 +569,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep57_20261223_081355.mp4",
     "thumbnail_file": "thumb_ep57_20261223_081355.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 58,
+    "topic": "Искусство «остановки»: как вовремя снижать накал и возвращать нежность в паре",
+    "date": "2026-12-24T08:35:40.809204",
+    "duration_sec": 1402.04,
+    "duration_min": 23.37,
+    "video_file": "podcast_ep58_20261224_081126.mp4",
+    "thumbnail_file": "thumb_ep58_20261224_081126.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
