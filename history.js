@@ -579,6 +579,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep58_20261224_081126.mp4",
     "thumbnail_file": "thumb_ep58_20261224_081126.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 59,
+    "topic": "Искусство просить поддержку, когда кажется, что «не имеешь права»",
+    "date": "2026-12-25T08:46:37.930590",
+    "duration_sec": 1362.44,
+    "duration_min": 22.71,
+    "video_file": "podcast_ep59_20261225_082926.mp4",
+    "thumbnail_file": "thumb_ep59_20261225_082926.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
