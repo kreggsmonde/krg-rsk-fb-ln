@@ -588,5 +588,15 @@
     "video_file": "podcast_ep59_20261225_082926.mp4",
     "thumbnail_file": "thumb_ep59_20261225_082926.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 60,
+    "topic": "Искусство говорить о боли «без атаки»: как снижать оборону и сохранять близость",
+    "date": "2026-12-26T08:19:56.517745",
+    "duration_sec": 1360.93,
+    "duration_min": 22.68,
+    "video_file": "podcast_ep60_20261226_080337.mp4",
+    "thumbnail_file": "thumb_ep60_20261226_080337.jpg",
+    "platform": "Local"
   }
 ]
