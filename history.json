@@ -598,5 +598,15 @@
     "video_file": "podcast_ep60_20261226_080337.mp4",
     "thumbnail_file": "thumb_ep60_20261226_080337.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 61,
+    "topic": "Искусство тёплых границ: как защищать себя и не превращать любовь в бой",
+    "date": "2026-12-27T08:18:49.363807",
+    "duration_sec": 1362.76,
+    "duration_min": 22.71,
+    "video_file": "podcast_ep61_20261227_080511.mp4",
+    "thumbnail_file": "thumb_ep61_20261227_080511.jpg",
+    "platform": "Local"
   }
 ]
