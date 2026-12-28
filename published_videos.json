@@ -608,5 +608,15 @@
     "video_file": "podcast_ep61_20261227_080511.mp4",
     "thumbnail_file": "thumb_ep61_20261227_080511.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 62,
+    "topic": "Искусство нежного «я слышу тебя»: как отвечать так, чтобы не спорить с любовью",
+    "date": "2026-12-28T09:33:28.545233",
+    "duration_sec": 1418.32,
+    "duration_min": 23.64,
+    "video_file": "podcast_ep62_20261228_091508.mp4",
+    "thumbnail_file": "thumb_ep62_20261228_091508.jpg",
+    "platform": "Local"
   }
 ]
