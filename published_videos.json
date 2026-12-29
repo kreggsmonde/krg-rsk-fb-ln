@@ -618,5 +618,15 @@
     "video_file": "podcast_ep62_20261228_091508.mp4",
     "thumbnail_file": "thumb_ep62_20261228_091508.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 63,
+    "topic": "Искусство тёплого «пойми меня»: как просить, чтобы вас не спасали, а слышали",
+    "date": "2026-12-29T09:14:31.993996",
+    "duration_sec": 1353.32,
+    "duration_min": 22.56,
+    "video_file": "podcast_ep63_20261229_090038.mp4",
+    "thumbnail_file": "thumb_ep63_20261229_090038.jpg",
+    "platform": "Local"
   }
 ]
