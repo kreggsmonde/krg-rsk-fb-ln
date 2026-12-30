@@ -629,6 +629,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep63_20261229_090038.mp4",
     "thumbnail_file": "thumb_ep63_20261229_090038.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 64,
+    "topic": "Искусство бережного «я выбираю тебя»: как возвращать близость, когда внутри сомнения",
+    "date": "2026-12-30T09:15:03.572441",
+    "duration_sec": 1316.96,
+    "duration_min": 21.95,
+    "video_file": "podcast_ep64_20261230_085551.mp4",
+    "thumbnail_file": "thumb_ep64_20261230_085551.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
