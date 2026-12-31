@@ -639,6 +639,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep64_20261230_085551.mp4",
     "thumbnail_file": "thumb_ep64_20261230_085551.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 65,
+    "topic": "Искусство говорить о расхождении, не превращая его в разрыв",
+    "date": "2026-12-31T09:08:10.576865",
+    "duration_sec": 1370.43,
+    "duration_min": 22.84,
+    "video_file": "podcast_ep65_20261231_085349.mp4",
+    "thumbnail_file": "thumb_ep65_20261231_085349.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
