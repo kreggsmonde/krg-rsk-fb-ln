@@ -649,6 +649,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep65_20261231_085349.mp4",
     "thumbnail_file": "thumb_ep65_20261231_085349.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 66,
+    "topic": "Искусство «контракта близости»: как договориться о правилах нежности без давления и молчаливых ожиданий",
+    "date": "2027-01-01T09:26:47.326656",
+    "duration_sec": 1372.74,
+    "duration_min": 22.88,
+    "video_file": "podcast_ep66_20270101_091222.mp4",
+    "thumbnail_file": "thumb_ep66_20270101_091222.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
