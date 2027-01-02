@@ -659,6 +659,16 @@ const PODCAST_HISTORY = [
     "video_file": "podcast_ep66_20270101_091222.mp4",
     "thumbnail_file": "thumb_ep66_20270101_091222.jpg",
     "platform": "Local"
+  },
+  {
+    "episode": 67,
+    "topic": "Искусство безопасных «разговоров по кругу»: как не спорить до отдаления",
+    "date": "2027-01-02T09:04:29.952607",
+    "duration_sec": 1376.15,
+    "duration_min": 22.94,
+    "video_file": "podcast_ep67_20270102_084449.mp4",
+    "thumbnail_file": "thumb_ep67_20270102_084449.jpg",
+    "platform": "Local"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
